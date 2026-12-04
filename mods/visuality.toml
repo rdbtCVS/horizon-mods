@@ -1,0 +1,38 @@
+id = "visuality"
+kind = "native-mod"
+name = "Visuality"
+summary = "A port of PinkGoosik's Visuality: ore and armor sparkles, hit particles, charged creeper sparks, soul wisps and rain circles on water."
+description = """
+A client-side port of [Visuality](https://github.com/PinkGoosik/visuality) by PinkGoosik (MIT) to a Horizon native
+mod. The code is written for Horizon and follows the original's rules. The particle textures and the translations of
+the setting names come from the original. Not made or endorsed by Visuality's author.
+
+- **Sparkles** on gold, diamond and emerald ores, amethyst clusters and worn gold and diamond armor, full-bright.
+- **Hit particles**: bones, wither bones, emeralds and feathers matching the chicken's variant.
+- **Sparks** on charged creepers, **soul wisps** on soul sand and soil, also while sprinting on them.
+- **Rain circles** on water, in the biome's water colour.
+
+The original's slime blobs are switched off in its own source, so they are not ported. Switches, density and radius
+are in Options > Mods > Visuality; the hit, armor and block lists are in
+`horizon-mod-data/visuality/lists.txt`. Client only: the server needs nothing.
+
+**Build requirement.** Pinned to commit `8c40222` of the temporary mirror rdbtCVS/horizon. No signed Mod SDK is
+published for that commit yet, so the launcher cannot build it for players until one is.
+
+**Known limit.** Under a `shaders/` pack with its own terrain programs the water circles do not show."""
+authors = ["ZiQu-dev"]
+owners = ["ZiQu-dev"]
+owner_ids = [75249449]
+license = "MIT"
+source = "https://github.com/ZiQu-dev/horizon-visuality"
+icon = "icons/visuality.png"
+categories = ["decoration"]
+tags = ["particles", "effects", "visual", "port"]
+
+[[versions]]
+version = "0.1.0"
+published = "2026-12-01"
+game = "26.3"
+file = "visuality-0.1.0.hmod"
+sha256 = "b2bffad3b08a008b8096fd7fb3351d85cb65384b259433a524d8e2dd4d867829"
+changelog = "First release, pinned to rdbtCVS/horizon 8c40222 (2026-11-30) and horizon-mixins e59da90."
